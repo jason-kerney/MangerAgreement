@@ -1,0 +1,23 @@
+(section-meta
+    (title Team Success)
+    (author Jason Kerney)
+    (include
+        (Section ./summary.md)
+        (Section ./outcomes.md)
+        (Section ./outcomesExplanation.md)
+        (Section ./safety.md)
+        (Section ./quality.md)
+        (Section ./collaberation.md)
+        (Section ./impact.md)
+        (Section ./improvement.md)
+        (Section ./goals.md)
+        (Section ./ballance.md)
+    )
+)
+
+(content
+    (toc
+        (label Table of Contents)
+        (style numbered-labeled)
+    )
+)

@@ -1,0 +1,24 @@
+(section-meta
+    (title My Accountability to Building an Environment)
+    (author Jason Kerney)
+    (include
+        (Section ./summary.md)
+        (Section ./feedback.md)
+        (Section ./safety.md)
+        (Section ./quality.md)
+        (Section ./collaboration.md)
+        (Section ./impact.md)
+        (Section ./improvement.md)
+        (Section ./goals.md)
+        (Section ./balance.md)
+        (Section ./success.md)
+        (Section ./growth.md)
+    )
+)
+
+(content
+    (toc
+        (label Table of Contents)
+        (style numbered-labeled)
+    )
+)

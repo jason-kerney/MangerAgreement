@@ -1,0 +1,16 @@
+(section-meta
+    (title Me as a Manager)
+    (author Jason Kerney)
+    (include
+        (Section ./statement.md)
+        (Section ./contrib.md)
+        (Section ./license.md)
+    )
+)
+
+(content
+    (toc
+        (label Table of Contents)
+        (style numbered-labeled)
+    )
+)

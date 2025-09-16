@@ -1,7 +1,4 @@
-<!--bl
-(filemeta
-    (title "Achievement of Goals Outcomes"))
-/bl-->
+<!-- (dl (section-meta Achievement of Goals Outcomes)) -->
 These outcomes are demonstrated by a team that consistently meets or exceeds expectations while maintaining transparency and honesty regarding ongoing projects and progress.
 
 * __Example:__ The team is communicating on the status of what they are working on, and the Product Owner, customer, and business partners are not surprised.

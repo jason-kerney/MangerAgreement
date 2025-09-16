@@ -1,7 +1,4 @@
-<!--bl
-(filemeta
-    (title "Continuous Improvement Outcomes"))
-/bl-->
+<!-- (dl (section-meta Continuous Improvement Outcomes)) -->
 These outcomes are demonstrated by a team that actively seeks feedback, identifies areas for growth, and makes necessary changes to enhance processes, productivity, and overall effectiveness.
 
 * __Example:__ Not accepting a stale retrospectives that show a pattern of small changes that do not actually improve the system.

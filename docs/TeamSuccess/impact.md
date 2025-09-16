@@ -1,7 +1,4 @@
-<!--bl
-(filemeta
-    (title "Business Impact Outcomes"))
-/bl-->
+<!-- (dl (section-meta Business Impact Outcomes)) -->
 These outcomes are supported by a team that understands the business context and recognizes how their work contributes to the organization's success. They prioritize delivering value to the business through revenue generation, cost savings, or process improvements.
 
 * __Example:__ During sprint review the team talks to why changes matter.

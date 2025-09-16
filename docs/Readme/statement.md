@@ -1,7 +1,4 @@
-<!--bl
-(filemeta
-    (title "Guiding Statement"))
-/bl-->
+<!-- (dl (section-meta Guiding Statement)) -->
 
 As a Software Development Manager my, primary, goal is to ensure an environment that enables success and gives the team a shared vision. That goal can be broken down into 4 sub goals. Those sub-goals are below in priority order:
 

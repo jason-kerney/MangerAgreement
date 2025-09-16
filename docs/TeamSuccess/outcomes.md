@@ -1,7 +1,4 @@
-<!--bl
-(filemeta
-    (title "Outcomes of a Successful Team"))
-/bl-->
+<!-- (dl (section-meta Outcomes of a Successful Team)) -->
 These outcomes result from team success and should be treated as outcomes, not activities. The order of listing reflects their priority to me, with some determined by their contribution to achieving the next item.
 
 1. [Psychological Safety Outcomes](#psychological-safety-outcomes)

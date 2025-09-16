@@ -1,8 +1,4 @@
-<!--bl
-(filemeta
-    (title "Individual Success Within the Company"))
-/bl-->
-
+<!-- (dl (section-meta Individual Success Within the Company)) -->
 * Am I helping you formulate clear and achievable goals and expectations that align with your personal growth and career aspirations?
 * Am I offering opportunities for professional development, such as training, workshops, or mentorship programs, to help you enhance your skills and advance in your career?
 * Am I regularly providing constructive feedback and recognition to acknowledge your individual achievements and progress towards personal success?

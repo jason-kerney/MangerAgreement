@@ -1,0 +1,20 @@
+(documents
+    (document
+        (team-success
+            (source ./TeamSuccess/_main.dlisp)
+            (output ../TeamSuccess.md)
+        )
+    )
+    (document
+        (readme
+            (source ./Readme/_main.dlisp)
+            (output ../Readme.md)
+        )
+    )
+    (document
+        (rubric
+            (source ./ManagerRubric/_main.dlisp)
+            (output ../ManagerRubric.md)
+        )
+    )
+)
